@@ -22,4 +22,7 @@ int main(int argc, char *argv[]) {
     }
     render_init(1920, 1080, gamename);
     gameentry(&config);
+    render_shutdown();
+
+    return 0;
 }
